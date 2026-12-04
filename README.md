@@ -1,6 +1,6 @@
 # Datrix demo websites
 
-Concept demo websites built by Mahmoud Laban (Datrix) to show the kind of sites he builds for local businesses.
+Concept demo websites built by Datrix to show the kind of sites we build for local businesses.
 
 IMPORTANT: every site here is a concept demo. The business names, details, prices and reviews inside them are fictional samples, not real clients.
 
